@@ -12,9 +12,21 @@ Browse the repository or [download](https://github.com/TaxMas/CubingEventsIcons/
 
 You can use the SVG files directly in your projects.
 
-For example, in HTML: `<img src="path/to/icon.svg" alt="3x3 Cube">`
+For example, in HTML: `\<img src="path/to/icon.svg" alt="3x3 Cube">`
 
 Or directly in an SVG editor such as Inkscape or Adobe Illustrator.
+
+# Icon Specifications
+
+All icons are designed using the smallest possible canvas while keeping their proportions, with the longest dimension set to 100 units.
+
+In the future, I plan to introduce square versions of all icons to provide a consistent format and make them easier to use in different applications.
+
+# Transparency
+
+Some icons currently use white shapes to cover portions of black shapes instead of using actual transparent cutouts. These white shapes are temporary and are intended to be removed in a future update, replacing them with proper transparent areas.
+
+As a result, not all white areas are truly transparent yet. This is a temporary implementation detail that will be addressed in future versions of the library.
 
 # Contributing
 
