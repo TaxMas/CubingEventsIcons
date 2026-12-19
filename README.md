@@ -22,12 +22,6 @@ All icons are designed using the smallest possible canvas while keeping their pr
 
 In the future, I plan to introduce square versions of all icons to provide a consistent format and make them easier to use in different applications.
 
-# Transparency
-
-Some icons currently use white shapes to cover portions of black shapes instead of using actual transparent cutouts. These white shapes are temporary and are intended to be removed in a future update, replacing them with proper transparent areas.
-
-As a result, not all white areas are truly transparent yet. This is a temporary implementation detail that will be addressed in future versions of the library.
-
 # Contributing
 
 Contributions are welcome!
