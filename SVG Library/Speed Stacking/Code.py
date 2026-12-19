@@ -1,19 +1,20 @@
-speedStacking(30, [(0, 0), (17, 30), (34, 0),
-                   (70, 0), (87, 30), (104, 0),
-                   (140, 0), (157, 30), (174, 0)], name = "3-3-3")
-
-speedStacking(30, [(0, 0), (17, 30), (34, 0),
-                   (70, 0), (87, 30), (104, 0),
-                   (140, 0), (157, 30), (174, 0),
-                   (210, 0), (227, 30), (244, 0)], name = "3-3-3-3")
-
-speedStacking(30, [(0, 0), (17, 30), (34, 0),
-                   (70, 0), (87, 30), (104, 0), (104, 60), (121, 30), (138, 0),
-                   (174, 0), (191, 30), (208, 0)], name = "3-6-3")
-
-speedStacking(30, [(0, 0), (17, 30), (34, 0), (34, 60), (51, 30), (68, 0),
-                   (104, 0), (121, 30), (138, 0), (138, 60), (155, 30), (172, 0)], name = "6-6")
-
-speedStacking(30, [(0, 0),
-                   (36, 0), (53, 30), (70, 0), (70, 60), (87, 30), (87, 90), (104, 0), (104, 60), (121, 30), (138, 0),
-                   (174, 0)], invert = [1], name = "1-10-1")
+speedStackingStacks([3], name = "3")
+speedStackingStacks([6], name = "6")
+speedStackingStacks([10], name = "10")
+speedStackingStacks([15], name = "15")
+speedStackingStacks([21], name = "21")
+speedStackingStacks([28], name = "28")
+speedStackingStacks([3, 3], name = "3-3")
+speedStackingStacks([3, 3, 3], name = "3-3-3")
+speedStackingStacks([3, 3, 3, 3], name = "3-3-3-3")
+speedStackingStacks([3, 3, 3, 3, 3], name = "3-3-3-3-3")
+speedStackingStacks([3, 6, 3], name = "3-6-3")
+speedStackingStacks([6, 6], name = "6, 6")
+speedStackingStacks([6, 3, 6], name = "6-3-6")
+speedStackingStacks([6, 6, 6], name = "6-6-6")
+speedStackingStacks([1, 10, 1], invert = [1], name = "1-10-1")
+speedStackingStacks([1, 15, 1], invert = [1], name = "1-15-1")
+speedStackingStacks([1, 21, 1], invert = [1], name = "1-21-1")
+speedStackingStacks([1, 28, 1], invert = [1], name = "1-28-1")
+speedStackingStacks([3, 6, 10], name = "3-6-10")
+speedStackingStacks([3, 6, 10, 15], name = "3-6-10-15")
