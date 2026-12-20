@@ -9,6 +9,8 @@ squareGrid(3, crazy=True, symbol=(5, "♅"), name="3x3x3 crazy uranus")
 squareGrid(3, crazy=True, symbol=(5, "♆"), name="3x3x3 crazy neptune")
 squareGrid(3, crazy=True, symbol=(5, "♇"), name="3x3x3 crazy pluto")
 
+squareGrid(3, rings = [(50, 50, 35, 37), (50, 50, 43, 45)], name = "3x3x3 double crazy")
+
 squareGrid(2, crazy=True, name = "2x2x2 crazy")
 squareGrid(4, crazy=True, crazy_R = 45, crazy_r = 43, name = "4x4x4 crazy A")
 squareGrid(4, crazy=True, crazy_R = 37, crazy_r = 35, name = "4x4x4 crazy B")
