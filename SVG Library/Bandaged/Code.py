@@ -1,0 +1,36 @@
+squareGrid(2, bandages = [(2, 4)], name = "2x2x2 bandaged")
+
+squareGrid(3, bandages = [(1, 2), (4, 7), (5, 8), (6, 9)], name = "3x3x3 bicube")
+squareGrid(3, bandages = [(1, 2), (4, 5, 7, 8), (6, 9)], name = "3x3x3 3 quads & 3 stripes")
+squareGrid(3, bandages = [(1, 2), (6, 9)], name = "3x3x3 3 stripes")
+squareGrid(3, bandages = [(4, 7), (5, 8), (6, 9)], name = "3x3x3 belt road")
+squareGrid(3, bandages = [(2, 3), (5, 6)], name = "3x3x3 2 slices")
+squareGrid(3, bandages = [(2, 3), (5, 6), (8, 9)], name = "3x3x3 3 slices")
+squareGrid(3, bandages = [(1, 2), (4, 5), (7, 8), (3, 6, 9)], name = "3x3x3 chillen")
+
+squareGrid(4, bandages = [(3, 4), (7, 8), (9, 13), (10, 14), (11, 12, 15, 16)], name = "4x4x4 preon")
+squareGrid(4, bandages = [(1, 5), (2, 6), (3, 7), (4, 8), (9, 13), (10, 14), (11, 15), (12, 16)], name = "4x4x4 244")
+squareGrid(4, bandages = [(1, 2, 3), (8, 12, 16)], name = "4x4x4 3 strips")
+squareGrid(4, bandages = [(9, 10, 11, 12)], name = "4x4x4 UV2")
+squareGrid(4, bandages = [(3, 4, 7, 8), (9, 10, 13, 14)], name = "4x4x4 AI")
+squareGrid(4, bandages = [(5, 9, 13), (6, 10), (7, 11), (8, 12, 16), (14, 15)], name = "4x4x4 1C18")
+squareGrid(4, bandages = [(10, 11, 14, 15)], name = "4x4x4 big block")
+squareGrid(4, bandages = [(2, 3, 6, 7, 10, 11), (5, 9, 13), (8, 12, 16)], name = "4x4x4 bricks")
+squareGrid(4, bandages = [(6, 7), (10, 11)], name = "4x4x4 centre bandaged")
+squareGrid(4, bandages = [(1, 5), (3, 7), (4, 8), (6, 10), (9, 13), (11, 12), (14, 15)], name = "4x4x4 spiral")
+squareGrid(4, bandages = [(2, 3), (5, 6), (7, 8), (10, 11), (13, 14), (15, 16)], name = "4x4x4 wall")
+squareGrid(4, bandages = [(1, 2), (3, 4), (5, 9), (6, 7), (8, 12), (10, 11), (13, 14), (15, 16)], name = "4x4x4 window")
+squareGrid(4, bandages = [(1, 5, 9, 13), (4, 8, 12, 16)], name = "4x4x4 quintamese")
+
+squareGrid(5, bandages = [(1, 6, 11, 16, 21), (5, 10, 15, 20, 25)], name = "5x5x5 quintamese")
+squareGrid(5, bandages = [(1, 2), (4, 5), (6, 7), (9, 10), (16, 17), (19, 20), (21, 22), (24, 25)], name = "5x5x5 edge breaker")
+squareGrid(5, bandages = [(2, 7), (4, 9), (5, 10), (6, 11), (8, 13), (12, 17), (14, 15), (16, 21), (18, 19), (22, 23), (24, 25)], name = "5x5x5 spiral")
+squareGrid(5, bandages = [(2, 3, 4), (6, 7), (9, 10), (12, 13, 14), (16, 17), (19, 20), (22, 23, 24)], name = "5x5x5 wall")
+squareGrid(5, bandages = [(1, 2), (3, 4), (6, 11), (7, 12), (8, 13), (9, 14), (10, 15), (16, 21), (17, 22), (18, 23), (19, 24), (20, 25)], name = "5x5x5 professor bicube")
+
+squareGrid(6, bandages = [(2, 3), (4, 5), (7, 8), (9, 10), (11, 12), (14, 15), (16, 17), (19, 20), (21, 22), (23, 24), (26, 27), (28, 29), (31, 32), (33, 34), (35, 36)], name = "6x6x6 wall")
+
+squareGrid(7, bandages = [(1, 2), (3, 4, 5), (6, 7), (9, 10), (12, 13), (15, 16), (17, 18, 19), (20, 21), (23, 24), (26, 27), (29, 30), (31, 32, 33), (34, 35), (37, 38), (40, 41), (43, 44), (45, 46, 47), (48, 49)], name = "7x7x7 wall")
+squareGrid(7, bandages = [(1, 2, 3), (5, 6, 7), (8, 9, 15, 16, 22, 23, 29, 30, 36, 37), (10, 17), (12, 19), (13, 14, 20, 21, 27, 28, 34, 35, 41, 42), (31, 38), (33, 40), (43, 44, 45), (47, 48, 49)], name = "7x7x7 hat zoh")
+
+squareGrid(8, bandages = [(5, 6, 13, 14), (7, 8, 15, 16), (21, 22, 29, 30), (23, 24, 31, 32), (33, 34, 35, 36, 41, 42, 43, 44, 49, 50, 51, 52, 57, 58, 59, 60)], name = "8x8x8 multi AI")
