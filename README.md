@@ -12,7 +12,7 @@ Browse the repository or [download](https://github.com/TaxMas/CubingEventsIcons/
 
 You can use the SVG files directly in your projects.
 
-For example, in HTML: `<img src="path/to/icon.svg" alt="3x3 Cube">`
+For example, in HTML: `<img src="Bandaged/3x3x3 bicube.svg" alt="Bicube">`
 
 Or directly in an SVG editor such as Inkscape or Adobe Illustrator.
 
