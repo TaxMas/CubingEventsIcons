@@ -55,6 +55,8 @@ For example:
 <!-- Icons from github.com/TaxMas/CubingEventsIcons -->
 ```
 
+All icons were created from scratch. This is an unofficial project, not affiliated with or endorsed by the World Cube Association. Some simple icons may resemble the official ones.
+
 # Contributing
 
 Contributions are welcome!
