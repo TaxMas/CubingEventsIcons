@@ -42,7 +42,7 @@ In the future, I plan to introduce square versions of all icons to provide a con
 
 # License and Credits
 
-The icons and code in this repository are free to use, **as long as you give credit**.
+The icons in this repository, including their SVG code, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You are free to use, modify and share them, including commercially, **as long as you give credit**. If you modify them, please say so.
 
 You can do this by including `github.com/TaxMas/CubingEventsIcons` in either of these places:
 
